@@ -765,6 +765,11 @@ html.ready .hero-card > :not(h1){animation:wIn .8s cubic-bezier(.2,.8,.25,1) bot
 .foot-staff:hover{opacity:1}
 /* Motion toggle (footer): full motion by default, visitors can turn it off */
 .motion-toggle{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+.holiday{background:linear-gradient(180deg,var(--gold-soft),transparent)}
+.holiday .party{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(20px,4vw,44px);align-items:center;margin-top:clamp(28px,4vw,44px)}
+.holiday .party img{width:100%;height:auto;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.holiday .party h3{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:.3em 0}
+@media (max-width:760px){.holiday .party{grid-template-columns:1fr}}
 </style>
 
 <style>
@@ -1148,6 +1153,34 @@ footer.site h4{font-size:.78rem}
       </div>
     </div>
   </section>
+
+  <section class="band holiday" data-jump="Halloween" id="j-holiday" data-until="2026-11-01">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Holiday sessions &middot; Halloween</p>
+        <h2>&#127875; Toddler Pumpkin Collage</h2>
+        <p class="lede">Toddlers glue orange paper pieces onto a pumpkin outline, building fine motor skills and hand-eye coordination while exploring colors and creativity.</p>
+      </div>
+      <div class="mealstrip">
+        <figure class="meal" style="margin:0"><img src="img/hw-collage-proud.jpg?v=1" alt="Smiling preschooler holding up a finished orange paper pumpkin collage" loading="lazy" srcset="img/w480/hw-collage-proud.jpg?v=1 480w, img/hw-collage-proud.jpg?v=1 900w" sizes="(max-width:760px) 100vw, 380px" width="900" height="1200" decoding="async"><figcaption class="cap">Proud of the finished pumpkin</figcaption></figure>
+        <figure class="meal" style="margin:0"><img src="img/hw-collage-placing.jpg?v=1" alt="Child placing orange paper squares onto dark paper" loading="lazy" srcset="img/w480/hw-collage-placing.jpg?v=1 640w, img/hw-collage-placing.jpg?v=1 1200w" sizes="(max-width:760px) 100vw, 380px" width="1200" height="900" decoding="async"><figcaption class="cap">Placing each piece by hand</figcaption></figure>
+        <figure class="meal" style="margin:0"><img src="img/hw-collage-glue.jpg?v=1" alt="Toddler in a high chair using a purple glue stick on orange paper pieces" loading="lazy" srcset="img/w480/hw-collage-glue.jpg?v=1 480w, img/hw-collage-glue.jpg?v=1 900w" sizes="(max-width:760px) 100vw, 380px" width="900" height="1200" decoding="async"><figcaption class="cap">Glue stick practice</figcaption></figure>
+        <figure class="meal" style="margin:0"><img src="img/hw-collage-infant.jpg?v=1" alt="Infant looking down at a pumpkin collage held in front of her" loading="lazy" srcset="img/w480/hw-collage-infant.jpg?v=1 480w, img/hw-collage-infant.jpg?v=1 900w" sizes="(max-width:760px) 100vw, 380px" width="900" height="1200" decoding="async"><figcaption class="cap">Our youngest artists join in</figcaption></figure>
+        <figure class="meal" style="margin:0"><img src="img/hw-collage-press.jpg?v=1" alt="Toddler pressing a stack of orange paper pieces onto the page" loading="lazy" srcset="img/w480/hw-collage-press.jpg?v=1 480w, img/hw-collage-press.jpg?v=1 900w" sizes="(max-width:760px) 100vw, 380px" width="900" height="1200" decoding="async"><figcaption class="cap">Press and stick</figcaption></figure>
+        <figure class="meal" style="margin:0"><img src="img/hw-collage-stem.jpg?v=1" alt="Child holding a pumpkin collage with a green paper stem" loading="lazy" srcset="img/w480/hw-collage-stem.jpg?v=1 480w, img/hw-collage-stem.jpg?v=1 900w" sizes="(max-width:760px) 100vw, 380px" width="900" height="1200" decoding="async"><figcaption class="cap">A green stem finishes the pumpkin</figcaption></figure>
+      </div>
+      <div class="party">
+        <img src="img/hw-party-flyer.jpg?v=1" alt="ECU Costume Party flyer: date change, Thursday, October 29, 2026, 2:00 to 3:00 PM" loading="lazy" srcset="img/w480/hw-party-flyer.jpg?v=1 480w, img/hw-party-flyer.jpg?v=1 993w" sizes="(max-width:760px) 100vw, 420px" width="993" height="1200" decoding="async">
+        <div>
+          <p class="eyebrow">Costume Party &middot; Date change</p>
+          <h3>Thursday, October 29, 2026<br>2:00 PM &ndash; 3:00 PM</h3>
+          <p>Get ready for a fun-filled afternoon of costumes, games, and Halloween fun!</p>
+          <p><strong>Parents are welcome to join the fun.</strong> Come dressed up and celebrate with your little one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>document.querySelectorAll('[data-until]').forEach(function(e){if(new Date()>=new Date(e.dataset.until+'T00:00:00'))e.remove()})</script>
 
   <section class="band" data-jump="Photos" id="j-photos">
     <div class="wrap">
