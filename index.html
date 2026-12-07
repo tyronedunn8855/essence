@@ -1182,6 +1182,21 @@ footer.site h4{font-size:.78rem}
   </section>
   <script>document.querySelectorAll('[data-until]').forEach(function(e){if(new Date()>=new Date(e.dataset.until+'T00:00:00'))e.remove()})</script>
 
+  <section class="band holiday" data-jump="Recent days" id="j-recent">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Recent days at ECU</p>
+        <h2>PJ Day and Learning Day</h2>
+        <p class="lede">We wore pajamas for Friendsgiving, and we held up our letters on learning day.</p>
+      </div>
+      <div class="mealstrip">
+        <figure class="meal" style="margin:0"><img src="img/pj-day-friendsgiving.jpg?v=1" alt="Smiling toddler in plaid pajama pants holding toys on Friendsgiving PJ day" loading="lazy" srcset="img/w480/pj-day-friendsgiving.jpg?v=1 480w, img/w960/pj-day-friendsgiving.jpg?v=1 960w, img/pj-day-friendsgiving.jpg?v=1 1125w" sizes="(max-width:760px) 100vw, 380px" width="1125" height="1500" decoding="async"><figcaption class="cap">Friendsgiving PJ Day</figcaption></figure>
+        <figure class="meal" style="margin:0"><img src="img/learning-letter-pair.jpg?v=1" alt="Two children holding green cards with a lowercase a and a capital A" loading="lazy" srcset="img/w480/learning-letter-pair.jpg?v=1 480w, img/w960/learning-letter-pair.jpg?v=1 960w, img/learning-letter-pair.jpg?v=1 1125w" sizes="(max-width:760px) 100vw, 380px" width="1125" height="1500" decoding="async"><figcaption class="cap">Little a and big A</figcaption></figure>
+        <figure class="meal" style="margin:0"><img src="img/learning-letter-smile.jpg?v=1" alt="Smiling child in pink holding a green card with a lowercase a" loading="lazy" srcset="img/w480/learning-letter-smile.jpg?v=1 480w, img/w960/learning-letter-smile.jpg?v=1 960w, img/learning-letter-smile.jpg?v=1 1125w" sizes="(max-width:760px) 100vw, 380px" width="1125" height="1500" decoding="async"><figcaption class="cap">Learning the letter a</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
   <section class="band" data-jump="Photos" id="j-photos">
     <div class="wrap">
       <div class="sec-head">
@@ -1862,7 +1877,7 @@ footer.site h4{font-size:.78rem}
   $("#yr").textContent = new Date().getFullYear();
 
   /* responsive images: img/w480 and img/w960 hold smaller copies of each photo */
-  var IMGW = {"art-collage.jpg":701,"bath-ocean.jpg":624,"bath-space.jpg":808,"blocks.jpg":900,"chef-smile.jpg":1125,"dramatic-play.jpg":1200,"enrolling-flyer.jpg":894,"g-cubbies.jpg":1200,"infant-cribs.jpg":1200,"infant-nook.jpg":1500,"infant-room.jpg":1200,"infant-shelf.jpg":1500,"little-hands.jpg":910,"meal-breakfast.jpg":1200,"meal-pancakes.jpg":900,"meal-quesadilla.jpg":900,"meal-rice.jpg":900,"music-shelf.jpg":1500,"play-wall.jpg":900,"preschool-room.jpg":1200,"pretend-kitchen.jpg":1500,"sensory-table.jpg":1125,"snack-bagels.jpg":1500,"snack-yogurt.jpg":1125,"storefront.jpg":1200,"toddler-room.jpg":1200,"tour-form.jpg":800,"welcome-easel.jpg":675};
+  var IMGW = {"pj-day-friendsgiving.jpg":1125,"learning-letter-pair.jpg":1125,"learning-letter-smile.jpg":1125,"art-collage.jpg":701,"bath-ocean.jpg":624,"bath-space.jpg":808,"blocks.jpg":900,"chef-smile.jpg":1125,"dramatic-play.jpg":1200,"enrolling-flyer.jpg":894,"g-cubbies.jpg":1200,"infant-cribs.jpg":1200,"infant-nook.jpg":1500,"infant-room.jpg":1200,"infant-shelf.jpg":1500,"little-hands.jpg":910,"meal-breakfast.jpg":1200,"meal-pancakes.jpg":900,"meal-quesadilla.jpg":900,"meal-rice.jpg":900,"music-shelf.jpg":1500,"play-wall.jpg":900,"preschool-room.jpg":1200,"pretend-kitchen.jpg":1500,"sensory-table.jpg":1125,"snack-bagels.jpg":1500,"snack-yogurt.jpg":1125,"storefront.jpg":1200,"toddler-room.jpg":1200,"tour-form.jpg":800,"welcome-easel.jpg":675};
   function rimg(attrs, sizes){
     var m = /^img\/([a-z0-9-]+\.jpg)(\?v=\d+)?$/.exec(attrs.src || ""), w = m && IMGW[m[1]];
     if(w){
@@ -1966,8 +1981,11 @@ footer.site h4{font-size:.78rem}
   }
 
   /* ---------------- gallery ---------------- */
-  var CATS = [["all","Everything"],["rooms","Classrooms"],["play","Play &amp; learning"],["meals","Meals"],["building","The building"]];
+  var CATS = [["all","Everything"],["rooms","Classrooms"],["play","Play &amp; learning"],["events","Events"],["meals","Meals"],["building","The building"]];
   var GALLERY = [
+    ["img/pj-day-friendsgiving.jpg?v=1",  "Friendsgiving PJ Day","events"],
+    ["img/learning-letter-pair.jpg?v=1",  "Learning day: little a and big A","play"],
+    ["img/learning-letter-smile.jpg?v=1", "Learning day: the letter a","play"],
     ["img/storefront.jpg?v=3",      "The ECU building on West Appleton Avenue","building"],
     ["img/preschool-room.jpg?v=3",  "Preschool room, set up for the morning","rooms"],
     ["img/little-hands.jpg?v=3",    "Pencil and crayon grip practice for our one year olds","play"],
